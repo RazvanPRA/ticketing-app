@@ -43,3 +43,50 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### AI agents / assistants ###
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+AGENTS.md
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.codeium/
+.continue/
+.aider*
+.copilot/
+.github/copilot-instructions.md
+.codex/
+.gemini/
+GEMINI.md
+.roo/
+.clinerules
+.cline/
+
+### Secrets / credentials ###
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+*.secret
+*-secret.*
+service-account*.json
+gcp-key*.json
+application-local.*
+application-secret*.*
+local.properties
+gradle.properties.local
