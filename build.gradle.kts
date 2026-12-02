@@ -1,6 +1,5 @@
 plugins {
     id("java")
-    application
 }
 
 group = "ro.frit"
@@ -23,10 +22,6 @@ java {
     toolchain {
         languageVersion = JavaLanguageVersion.of(25)
     }
-}
-
-application {
-    mainClass = "ro.frit.Main"
 }
 
 tasks.test {
